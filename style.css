@@ -1,0 +1,410 @@
+
+/* Beyond the Sound - Homepage CSS */
+
+
+/* Color scheme from the website planning assignment */
+
+:root {
+    --text: #1d3028;
+    --background: #f5f7f2;
+    --primary: #1e523c;
+    --secondary: #a5b6a9;
+    --accent: #6a90a0;
+}
+
+
+/* General website styles */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background-color: var(--background);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 2rem;
+}
+
+a {
+    color: inherit;
+}
+
+
+
+/* Header and logo */
+
+header {
+    padding: 28px 0;
+    background-color: white;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+}
+
+.header-content > a {
+    flex-shrink: 0;
+}
+
+/* Website logo */
+
+.logo {
+    width: 180px;
+    height: auto;
+    display: block;
+}
+
+/* Website name and description */
+
+.header-text {
+    text-align: left;
+    border-left: 2px solid var(--secondary);
+    padding-left: 25px;
+}
+
+header h1 {
+    margin: 0;
+    color: var(--primary);
+    font-size: 2.4rem;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 4px 0 0;
+}
+
+
+/* Website title and description */
+
+.header-text {
+    text-align: left;
+    border-left: 2px solid var(--secondary);
+    padding-left: 25px;
+}
+
+header h1 {
+    margin: 0;
+    color: var(--primary);
+    font-size: 2.4rem;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 4px 0 0;
+}
+
+
+/* Navigation */
+
+nav {
+    background-color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    padding: 14px 18px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.current {
+    background-color: #143d2c;
+}
+
+
+/* Featured photo and welcome */
+
+.hero {
+    min-height: 460px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background-color: var(--primary);
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.48),
+            rgba(0, 0, 0, 0.05)
+        ),
+        url('images/header.jpeg');
+
+    background-position: center 55%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    padding: 65px 0;
+}
+
+.hero h2 {
+    max-width: 650px;
+    margin-bottom: 15px;
+    font-size: 3rem;
+    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+.hero p {
+    max-width: 550px;
+    font-size: 1.15rem;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
+
+
+/* Website buttons */
+
+.button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 24px;
+    background-color: var(--primary);
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #143d2c;
+}
+
+.hero .button {
+    background-color: white;
+    color: var(--primary);
+}
+
+.hero .button:hover {
+    background-color: #e5ebe6;
+}
+
+
+/* Intro section */
+
+.intro {
+    padding: 65px 0;
+    text-align: center;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+
+/* Gallery cards */
+
+.gallery-section {
+    padding: 60px 0 75px;
+    background-color: #eaf0e9;
+}
+
+.gallery-section h2 {
+    margin-bottom: 5px;
+}
+
+.section-description {
+    margin-bottom: 30px;
+}
+
+
+/* Three-column gallery layout */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+
+/* Individual gallery boxes */
+
+.gallery-card {
+    overflow: hidden;
+    background-color: white;
+    color: var(--text);
+    border-radius: 5px;
+    text-decoration: none;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Empty gallery photo spaces */
+
+.blank-photo {
+    display: block;
+    width: 100%;
+    height: 200px;
+    background-color: white;
+    border-bottom: 1px solid #d5ddd5;
+}
+
+
+/* Styling for future gallery photographs */
+
+.gallery-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/* Gallery titles and links */
+
+.gallery-card h3 {
+    margin: 16px 16px 2px;
+}
+
+.gallery-card p {
+    margin: 0 16px 18px;
+    color: var(--primary);
+}
+
+
+/* Locations section */
+
+.locations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.locations img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+
+/* Footer */
+
+footer {
+    padding: 30px 0;
+    background-color: var(--primary);
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+footer p {
+    margin: 3px 0 0;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* Tablet screens */
+
+@media (max-width: 800px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .locations {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+}
+
+
+/* Mobile screens */
+
+@media (max-width: 540px) {
+
+    .header-content {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 140px;
+    }
+
+    .header-text {
+        text-align: center;
+        border-left: none;
+        padding-left: 0;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav a {
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    .hero h2 {
+        font-size: 2.2rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}
+
