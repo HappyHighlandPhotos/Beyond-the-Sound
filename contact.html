@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -111,7 +112,10 @@
       Please complete all the fields below.
     </p>
 
-<form class="contact-form" id="contactForm" action="#">
+<form class="contact-form"
+      id="contactForm"
+      action="https://formspree.io/f/moewabyo"
+      method="POST">
       <!-- FIRST AND LAST NAME -->
 
       <div class="form-row">
@@ -308,19 +312,6 @@
 
 <script>
 
-  const contactForm = document.getElementById("contactForm");
-  const formStatus = document.getElementById("formStatus");
-
-  contactForm.addEventListener("submit", function(event) {
-
-    event.preventDefault();
-
-    formStatus.textContent =
-      "Thank you! Your form has been completed successfully. This is a demonstration, and no message has been sent.";
-
-    contactForm.reset();
-
-  });
 
 </script>
 
