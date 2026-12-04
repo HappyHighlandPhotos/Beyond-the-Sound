@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Beyond the Sound for photography inquiries, questions, and feedback.">
+  <title>Contact | Beyond the Sound</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- WEBSITE HEADER AND LOGO -->
+
+<header class="site-header">
+
+  <div class="container branding">
+
+    <a href="index.html">
+      <img class="brand-logo"
+           src="Beyond the Sound Logo.png"
+           alt="Beyond the Sound Logo">
+    </a>
+
+    <div class="brand-text">
+      <h1>BEYOND THE SOUND</h1>
+      <p>Washington Landscape &amp; Nature Photography</p>
+    </div>
+
+  </div>
+
+  <!-- NAVIGATION -->
+
+  <nav class="site-nav">
+    <div class="container nav-links">
+
+      <a href="index.html">Home</a>
+      <a href="gallery.html">Photo Gallery</a>
+      <a href="locations.html">Locations</a>
+      <a href="about.html">About Me</a>
+      <a href="services.html">Photography Services</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+
+    </div>
+  </nav>
+
+</header>
+
+<!-- MAIN PAGE CONTENT -->
+
+<main class="container narrow-page">
+
+  <!-- PAGE TITLE -->
+
+  <section class="page-banner">
+
+    <h2>Contact Me</h2>
+
+    <p>
+      Have a question, photography inquiry, or location
+      recommendation? I would love to hear from you.
+    </p>
+
+  </section>
+
+  <!-- INTRODUCTION -->
+
+  <section class="intro">
+
+    <h2>Get in Touch</h2>
+
+    <p>
+      Whether you are interested in my photography,
+      would like to recommend a beautiful location
+      in Washington, or have feedback about my website,
+      please use the contact form below.
+    </p>
+
+  </section>
+
+<!-- DIRECT EMAIL CONTACT -->
+
+<section class="content-panel">
+
+  <h3>Email Me Directly</h3>
+
+  <p>
+    Have a question about my photography, interested
+    in purchasing a print, or want to discuss a
+    photography project? Feel free to contact me
+    directly through email.
+  </p>
+
+  <a class="button"
+     href="mailto:gooodkaele@gmail.com?subject=Beyond%20the%20Sound%20Inquiry">
+
+    Email Me Directly
+
+  </a>
+
+</section>
+
+  <!-- CONTACT FORM -->
+
+  <section class="content-panel">
+
+    <h3>Send a Message</h3>
+
+    <p>
+      Please complete all the fields below.
+    </p>
+
+<form class="contact-form" id="contactForm" action="#">
+      <!-- FIRST AND LAST NAME -->
+
+      <div class="form-row">
+
+        <label for="first-name">
+
+          First Name
+
+          <input type="text"
+                 id="first-name"
+                 name="first-name"
+                 placeholder="Enter your first name"
+                 autocomplete="given-name"
+                 required>
+
+        </label>
+
+        <label for="last-name">
+
+          Last Name
+
+          <input type="text"
+                 id="last-name"
+                 name="last-name"
+                 placeholder="Enter your last name"
+                 autocomplete="family-name"
+                 required>
+
+        </label>
+
+      </div>
+
+      <!-- EMAIL ADDRESS -->
+
+      <label for="email">
+
+        Email Address
+
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Enter your email address"
+               autocomplete="email"
+               required>
+
+      </label>
+
+      <!-- SUBJECT DROPDOWN -->
+
+      <label for="subject">
+
+        Subject
+
+        <select id="subject"
+                name="subject"
+                required>
+
+          <option value="" disabled selected>
+            Select a subject
+          </option>
+
+          <option value="general">
+            General Questions
+          </option>
+
+          <option value="locations">
+            Location Recommendations
+          </option>
+
+          <option value="photography">
+            Photography Inquiries
+          </option>
+
+          <option value="feedback">
+            Website Feedback
+          </option>
+
+          <option value="other">
+            Other
+          </option>
+
+        </select>
+
+      </label>
+
+      <!-- MESSAGE -->
+
+      <label for="message">
+
+        Message
+
+        <textarea id="message"
+                  name="message"
+                  rows="7"
+                  placeholder="Write your message here..."
+                  required></textarea>
+
+      </label>
+
+      <!-- SUBMIT BUTTON -->
+
+      <button type="submit" class="button">
+        Submit Message
+      </button>
+
+      <!-- FORM STATUS MESSAGE -->
+
+      <p id="formStatus"
+         class="form-status"
+         role="status"
+         aria-live="polite"></p>
+
+      <p class="subtle-note">
+        This contact form is part of a front-end
+        website project. Messages are not currently
+        sent or stored.
+      </p>
+
+    </form>
+
+  </section>
+
+  <!-- ADDITIONAL CONTACT INFORMATION -->
+
+  <section class="content-panel">
+
+    <h3>What Can You Contact Me About?</h3>
+
+    <ul>
+
+      <li>Questions about my photographs</li>
+
+      <li>Photography services and session inquiries</li>
+
+      <li>Photography print inquiries</li>
+
+      <li>Washington photography location recommendations</li>
+
+      <li>Website feedback and suggestions</li>
+
+      <li>Creative photography projects</li>
+
+    </ul>
+
+  </section>
+
+  <!-- THANK YOU SECTION -->
+
+  <section class="intro">
+
+    <h2>Thank You for Visiting!</h2>
+
+    <p>
+      I appreciate you taking the time to explore
+      Beyond the Sound and my photography.
+      I hope my work inspires you to discover
+      and appreciate the beauty of Washington State.
+    </p>
+
+    <a class="button" href="index.html">
+      Return Home
+    </a>
+
+    <a class="button" href="gallery.html">
+      View Photo Gallery
+    </a>
+
+  </section>
+
+</main>
+
+<!-- WEBSITE FOOTER -->
+
+<footer class="site-footer">
+
+  <div class="container footer-inner">
+
+    <div>
+      <strong>Beyond the Sound</strong>
+      <small>Washington nature photography portfolio</small>
+    </div>
+
+    <div class="footer-links">
+      <a href="about.html">About Me</a>
+      <a href="services.html">Photography Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- CONTACT FORM DEMONSTRATION -->
+
+<script>
+
+  const contactForm = document.getElementById("contactForm");
+  const formStatus = document.getElementById("formStatus");
+
+  contactForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    formStatus.textContent =
+      "Thank you! Your form has been completed successfully. This is a demonstration, and no message has been sent.";
+
+    contactForm.reset();
+
+  });
+
+</script>
+
+</body>
+</html>
